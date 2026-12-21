@@ -1,0 +1,3 @@
+# Logos propios de canales: un nombre por línea (sin .png), igual que el archivo de esta carpeta.
+# El nombre es el del canal en minúsculas, sin tildes y con guiones: "La Séptima" -> la-septima
+la-septima
